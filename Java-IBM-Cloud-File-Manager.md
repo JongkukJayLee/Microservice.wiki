@@ -40,11 +40,32 @@ Rest repositories to expose Spring Data repositories over REST
 
 (10) Issue: java -jar .\GS1CloudFileManager-0.0.1-SNAPSHOT.jar
 
-
-
-
-
 (11) Go to http://localhost:8080
+
+(12) Create Dockerfile
+
+```dockerfile
+FROM adoptopenjdk:8-jdk-hotspot
+
+RUN ln -fs /usr/share/zoneinfo/America/Toronto /etc/localtime && \
+    apt-get update && \
+    apt-get upgrade -y && \
+    apt-get install -y tzdata && \
+    dpkg-reconfigure --frontend noninteractive tzdata && \
+    apt-get clean && \
+    rm -rf /var/lib/apt/lists/*
+    
+COPY target/cloudfilemanager-api-0.0.1-SNAPSHOT.jar /opt/app/
+WORKDIR /opt/app
+
+EXPOSE 8040
+
+CMD ["java", "-jar", "/opt/app/cloudfilemanager-api-0.0.1-SNAPSHOT.jar"]
+```
+
+
+
+
 
 
 Spring Boot File Upload / Download Rest API Example
@@ -63,3 +84,22 @@ https://www.youtube.com/watch?v=JGc8KJai1f0
 Extending, Securing, and Dockerizing Spring Boot Microservices
 
 https://www.linkedin.com/learning/extending-securing-and-dockerizing-spring-boot-microservices/link-the-java-application-and-database-docker-containers?u=2169170
+
+
+Docker Command
+
+```
+docker build -t cloudfilemanager-api . 
+docker run cloudfilemanager-api:latest -i
+
+docker exec -it e723d0a5927b /bin/bash
+docker stop e723d0a5927b
+docker rm e723d0a5927b
+docker system prune -a
+
+docker run -p 127.0.0.1:8000:8080/tcp cloudfilemanager-api:latest bash
+
+docker run -P cloudfilemanager-api:latest bash
+```
+
+
