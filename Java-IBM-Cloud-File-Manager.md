@@ -63,6 +63,21 @@ EXPOSE 8040
 CMD ["java", "-jar", "/opt/app/cloudfilemanager-api-0.0.1-SNAPSHOT.jar"]
 ```
 
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/m3.jpg)
+
+
+
+Azure Devops setting
+
+(1) Kubernetes file setting
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/m4.jpg)
+
+(2) Pipeline Yaml file setting
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/m5.jpg)
+
+ 
 
 
 
