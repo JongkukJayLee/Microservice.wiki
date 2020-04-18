@@ -73,11 +73,11 @@ Azure Devops setting
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/m4.jpg)
 
-(2) Pipeline Yaml file setting
+(2) Environmental library setting
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/m5.jpg)
 
- 
+ (3) Pipeline Yaml file setting
 
 
 
