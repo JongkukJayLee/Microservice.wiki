@@ -30,6 +30,27 @@ Rest repositories to expose Spring Data repositories over REST
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/m2.jpg)
 
+(6) Open CMD
+
+(7) Go to the working directory: C:\Dev\SpringBoot\GS1CloudFileManager
+
+(8) Issue "mvn install"
+
+(9) Confirm if there is a jar file installed in target fold
+
+(10) Issue: java -jar .\GS1CloudFileManager-0.0.1-SNAPSHOT.jar
+
+
+
+
+
+(11) Go to http://localhost:8080
+
+
+Spring Boot File Upload / Download Rest API Example
+https://www.callicoder.com/spring-boot-file-upload-download-rest-api-example/
+
+
 Deploy Spring Boot Application to Apache Tomcat
 https://www.youtube.com/watch?v=kDZ5KkVQDxE
 
