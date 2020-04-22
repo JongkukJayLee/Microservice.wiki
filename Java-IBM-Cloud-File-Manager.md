@@ -65,9 +65,34 @@ CMD ["java", "-jar", "/opt/app/cloudfilemanager-api-0.0.1-SNAPSHOT.jar"]
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/m3.jpg)
 
+(13) docker build -t cloudfilemanager-api . 
 
+(14) docker run -p 127.0.0.1:8000:8080/tcp cloudfilemanager-api:latest
 
-Azure Devops setting
+(15) docker ps
+
+(16) go into docker container: docker exec -it 22deae9dc821 /bin/bash
+
+(17) create "Data" directory
+
+(18) Install VIM editor: https://stackoverflow.com/questions/31515863/how-to-run-vi-on-docker-container/43043211
+
+```
+apt-get update
+apt-get install vim
+```
+
+(19) Create Test file inside Data directory with vim editor
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/m6.jpg)
+
+(20) Download the test file with postman application
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/m7.jpg)
+
+(21) test it in web browser: http://localhost:8000/downloadFile/test.txt
+
+**Azure Devops setting**
 
 (1) Kubernetes file setting
 
