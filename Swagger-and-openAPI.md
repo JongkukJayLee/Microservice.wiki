@@ -682,3 +682,34 @@ components:
             
  ```
 
+Swagger UI
+
+Once writing an API definition file like above: hsport-api.yaml, interactive documentation can be generated from this file using using Swagger UI.
+
+Below figure shows how to generate the OpenAPI documentation.
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw11.jpg)
+
+(1) Save a yaml file --> (2) Copy the yaml file to the /Swagger-UI/dist directory --> (3) Copy dist directory to /code_workspace --> (4) Change the name of dist to api_docs --> (5) Open CMD --> (6) Go to the /code_workspace directory --> (7) Issue http-server api-docs -a 127.0.0.1 -p 8081
+
+When we enter the http://localhost:8081, then we can see the file that we made above.
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw12.jpg)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
