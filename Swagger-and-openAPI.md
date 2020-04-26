@@ -90,7 +90,48 @@ Read OpenAPI specification
 
 refer: https://www.linkedin.com/learning/building-apis-with-swagger-and-the-openapi-specification/defining-apis?u=2169170
 
+Paths with query parameters
 
+``` openapi
+openapi: 3.0.0
+info:
+  title: H Plus Sports API
+  version: 1.0.0
+paths:
+  /product:
+    get:
+      parameters: 
+        - in: query
+          name: pageNumber
+          description: Page number to return
+          required: false
+          schema:
+            type: integer
+            example: 1
+        - in: query
+          name: pageSize
+          description: Number of results in the page
+          required: false
+          schema:
+            type: integer
+            example: 10
+            maximum: 100
+      responses:
+        200:
+          description: This is a list of the products in the catalog
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  properties:
+                    id:
+                      type: integer
+                      example: 400
+                    name:
+                      type: string
+                      example: Lemon Water
+```
 
 
 
