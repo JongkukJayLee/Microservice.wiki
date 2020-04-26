@@ -729,9 +729,21 @@ The Process of Creating New API
 
 
 
+**Security schemes**
 
+https://www.linkedin.com/learning/building-apis-with-swagger-and-the-openapi-specification/security-schemes?u=2169170
 
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw14.jpg)
 
+(1) Click the '+' icon on the left side of the page
+
+(2) Select 'OAuth2.0 Password'
+
+(3) See the template file
+
+(4) Copy the security part and paste to the existing API file
+
+(5) Use security part within API resources
 
 
 
