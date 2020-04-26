@@ -169,7 +169,7 @@ paths:
           content:
             application/json:
               schema:
-                type: object
+                type: object # it will return object data type like json
                 properties:
                   id:
                     type: integer
