@@ -80,6 +80,17 @@ Shows:
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw9.jpg)
 
+Read OpenAPI specification
+
+(1) Go to https://github.com/OAI
+
+(2) Go to versons --> go to latest version
+
+(3) Look through it, especially schema part!
+
+refer: https://www.linkedin.com/learning/building-apis-with-swagger-and-the-openapi-specification/defining-apis?u=2169170
+
+
 
 
 
