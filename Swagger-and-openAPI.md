@@ -135,6 +135,50 @@ paths:
                       example: Lemon Water
 ```
 
+Template parameters in paths
+
+Template parameters == path variables
+
+https://www.linkedin.com/learning/building-apis-with-swagger-and-the-openapi-specification/template-parameters-in-paths?u=2169170
+
+``` yaml
+openapi: 3.0.0
+info:
+  title: H Plus Sports API
+  version: 1.0.0
+paths:
+  /product/{productId}:
+    get:
+      # this is a example of path variables (template parameters)
+      parameters: 
+        - in: path
+          name: productId
+          required: true
+          schema:
+            type: integer
+            example: 12345
+        - in: header # cookie information
+          name: customer-security-header
+          required: false
+          schema:
+            type: integer
+            example: 12312-323423-2323
+      responses:
+        200:
+          description: This is a list of the products in the catalog
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  id:
+                    type: integer
+                    example: 400
+                  name:
+                    type: string
+                    example: Lemon Water 
+```
+
 
 
   
