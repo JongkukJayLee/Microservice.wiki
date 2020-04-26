@@ -20,6 +20,29 @@ https://github.com/Swagger-api
 
 (8) run web server: http-server swagger-editor -a 127.0.0.1 -p 8080
 
+(9) Open swagger-editor http://localhost:8080
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw1.jpg)
+
+(10) open another cmd
+
+(11) cd code_workspace
+
+(12) RUN swagger ui: http-server swagger-ui -a 127.0.0.1 -p 8081
+
+(13) Open swagger-ui
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw2.jpg)
+
+
+
+
+  
+
+
+
+
+
 
 
 
