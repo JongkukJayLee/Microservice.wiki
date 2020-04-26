@@ -541,6 +541,28 @@ components:
                 example: This is an error
 ```
 
+Content negotiation
+
+https://www.linkedin.com/learning/building-apis-with-swagger-and-the-openapi-specification/content-negotiation?u=2169170
+
+``` yaml
+
+      responses:
+        200:
+          description: This is a list of the products in the catalog
+          content:
+            # Be able to define multiple content types
+            # The multiple types can be selected in UI
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Product'
+            application/xml:
+              schema:
+                $ref: '#/components/schemas/Product'
+
+```
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw10.jpg)
 
 
 
