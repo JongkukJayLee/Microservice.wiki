@@ -179,6 +179,134 @@ paths:
                     example: Lemon Water 
 ```
 
+Building posts with request bodies
+
+https://www.linkedin.com/learning/building-apis-with-swagger-and-the-openapi-specification/building-posts-with-request-bodies?u=2169170
+
+``` yaml
+openapi: 3.0.0
+info:
+  title: H Plus Sports API
+  version: 1.0.0
+paths:
+  /product:
+    post:
+      description: Add a product to the catalog
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                id:
+                  type: integer
+                  example: 400
+                name:
+                  type: string
+                  example: Lemon Water
+      responses:
+        200:
+          description: The product has been created.
+```
+
+Achieving reusability with components
+
+https://www.linkedin.com/learning/building-apis-with-swagger-and-the-openapi-specification/achieving-reusability-with-components?u=2169170
+
+``` yaml
+openapi: 3.0.0
+info:
+  title: H Plus Sports API
+  version: 1.0.0
+paths:
+  /product/{productId}:
+    get:
+      parameters: 
+        - in: path
+          name: productId
+          required: true
+          schema:
+            type: integer
+            example: 12345
+        - in: header
+          name: customer-security-header
+          required: false
+          schema:
+            type: integer
+            example: 12312-323423-2323
+      responses:
+        200:
+          description: This is a list of the products in the catalog
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Product'   # this is the component consuming part     
+  /product:
+    post:
+      description: Add a product to the catalog
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Product' # this is the component consuming part
+      responses:
+        200:
+          description: The product has been created.
+    get:
+      parameters: 
+        - in: query
+          name: pageNumber
+          description: Page number to return
+          required: false
+          schema:
+            type: integer
+            example: 1
+        - in: query
+          name: pageSize
+          description: Number of results in the page
+          required: false
+          schema:
+            type: integer
+            example: 10
+            maximum: 100
+      responses:
+        200:
+          description: This is a list of the products in the catalog
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Product' # this is the component consuming part
+
+# this is the component definition part for re-usability
+components:
+  schemas:
+    Product:
+      type: object
+      required: 
+        - name
+      properties:
+        id:
+          type: integer
+          example: 400
+        name:
+          type: string
+          example: Lemon Water
+        description:
+          type: string
+          example: Lemon Water
+        image_title:
+          type: string
+          example: mineral-water-lemon-lime
+        image:
+          type: string
+          example: https://hplussport.com/images/1234
+```
+
+
+
+
 
 
   
