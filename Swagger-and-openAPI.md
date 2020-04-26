@@ -92,6 +92,8 @@ refer: https://www.linkedin.com/learning/building-apis-with-swagger-and-the-open
 
 Paths with query parameters
 
+https://www.linkedin.com/learning/building-apis-with-swagger-and-the-openapi-specification/paths-with-query-parameters?u=2169170
+
 ``` yaml
 openapi: 3.0.0
 info:
@@ -100,7 +102,7 @@ info:
 paths:
   /product:
     get:
-      parameters: 
+      parameters: # this is an example of how to use parameters in openAPI
         - in: query
           name: pageNumber
           description: Page number to return
