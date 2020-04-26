@@ -696,10 +696,36 @@ When we enter the http://localhost:8081, then we can see the file that we made a
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw12.jpg)
 
+Building APIs within SwaggerHub
+
+https://www.linkedin.com/learning/building-apis-with-swagger-and-the-openapi-specification/building-apis-within-swaggerhub?u=2169170
+
+ In this chapter, we will shift our focus to SwaggerHub. SwaggerHub is a cloud-based development platform for API design and documentation with OpenAPI. 
 
 
 
+In the Swagger Hub, when we click the '+' icon on the left side of the page, we can see the slide menu. With those menu, we can work some like: 
 
+* Create new APIs
+* Import and Document APIs
+* Create New Domain
+* Create New Organization
+* Create New Project
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw13.jpg)
+
+
+The Process of Creating New API
+
+(1) Use template
+
+(2) Save and See APIs int the pages
+
+(3) Publish: Expose APIs from external clients
+
+(4) Create new version
+
+(5) Compare between two version
 
 
 
