@@ -36,7 +36,7 @@ https://github.com/Swagger-api
 
 3. Build Simple API
 
-``` swagger
+``` yaml
 openapi: 3.0.0
 info:
   title: H Plus Sports API
@@ -92,7 +92,7 @@ refer: https://www.linkedin.com/learning/building-apis-with-swagger-and-the-open
 
 Paths with query parameters
 
-``` openapi
+``` yaml
 openapi: 3.0.0
 info:
   title: H Plus Sports API
