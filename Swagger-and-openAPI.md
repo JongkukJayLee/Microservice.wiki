@@ -66,6 +66,20 @@ Shows:
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw3.jpg)
 
+**# Definition API**
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw4.jpg)
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw5.jpg)
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw6.jpg)
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw7.jpg)
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw8.jpg)
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw9.jpg)
+
 
 
 
