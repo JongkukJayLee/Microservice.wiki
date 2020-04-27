@@ -759,6 +759,8 @@ https://www.linkedin.com/learning/building-apis-with-swagger-and-the-openapi-spe
 
 (4) Change 'ref' element in the existing yaml files to use schema part in the domain
 
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw15.jpg)
+
 This domain YAML file shows how to insert the existing schema into the domain yaml file, and especially it shows the way to use components inside another component in a domain.
 
 ```yaml
@@ -842,6 +844,20 @@ paths:
                # this shows how to use domain
                $ref: 'https://api.swaggerhub.com/domains/hplussport1/hplus/2.0.0#/components/schemas/Order'
 ```
+
+Enforcing API standards
+
+https://www.linkedin.com/learning/building-apis-with-swagger-and-the-openapi-specification/enforcing-api-standards?u=2169170
+
+Swagger provides a way to adopt the best practices for an organization's API definitions by establishing standards at the organization level. 
+
+(1) Click the organization name on the left side of the page
+
+(2) Click "gear" icon in upper right of the page
+
+(3) Click "Standardizations" tab
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw16.jpg)
 
 
 
