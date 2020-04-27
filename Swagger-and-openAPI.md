@@ -12,7 +12,7 @@ https://github.com/Swagger-api
 
 (4) install web server: npm install -g http-server
 
-(5) cd   Swagger-editor 
+(5) cd Swagger-editor 
 
 (6) npm install
 
@@ -747,6 +747,8 @@ https://www.linkedin.com/learning/building-apis-with-swagger-and-the-openapi-spe
 
 **Domain**
 
+Domain is a namespace to use reusable components.
+
 https://www.linkedin.com/learning/building-apis-with-swagger-and-the-openapi-specification/domains?u=2169170
 
 (1) Click 'Create New Domain' on the left side of page
@@ -757,11 +759,7 @@ https://www.linkedin.com/learning/building-apis-with-swagger-and-the-openapi-spe
 
 (4) Change 'ref' element in the existing yaml files to use schema part in the domain
 
-
-
-
-
-Domain YAML file
+This domain YAML file shows how to insert the existing schema into the domain yaml file, and especially it shows the way to use components inside another component in a domain.
 
 ```yaml
 # OpenAPI version identifier - required for OpenAPI 3.0 domains
@@ -798,6 +796,7 @@ components:
           format: date-time
           example: 2019-01-10T16:37:30-08:00
         customer:
+          # this shows the way to use Customer component inside another component
           $ref: '#/components/schemas/Customer'
     Customer:
       type: object
