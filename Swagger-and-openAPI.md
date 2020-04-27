@@ -745,8 +745,104 @@ https://www.linkedin.com/learning/building-apis-with-swagger-and-the-openapi-spe
 
 (5) Use security part within API resources
 
+**Domain**
+
+https://www.linkedin.com/learning/building-apis-with-swagger-and-the-openapi-specification/domains?u=2169170
+
+(1) Click 'Create New Domain' on the left side of page
+
+(2) Copy the schema part of the existing yaml files
+
+(3) Paste them inside the domain file
+
+(4) Change 'ref' element in the existing yaml files to use schema part in the domain
 
 
+
+
+
+Domain YAML file
+
+```yaml
+# OpenAPI version identifier - required for OpenAPI 3.0 domains
+openapi: 3.0.0
+
+#######################
+# Optional info section
+#######################
+info:
+  title: HPlus Sports
+  description: Common components for HPlus Sport REST APIs
+  version: "2.0.0"
+
+components:
+
+  ####################
+  # Common data models
+  ####################
+  schemas:
+    Order:
+      type: object
+      properties:
+        id:
+          type: integer
+          example: 1
+        productId:
+          type: integer
+          example: 1234
+        quantity:
+          type: integer
+          example: 1
+        orderDate:
+          type: string
+          format: date-time
+          example: 2019-01-10T16:37:30-08:00
+        customer:
+          $ref: '#/components/schemas/Customer'
+    Customer:
+      type: object
+      required:
+        - firstName
+        - lastName
+        - customerNumber
+      properties:
+        customerNumber:
+          type: string
+          example: d290f1ee
+        firstName:
+          type: string
+          example: John
+        lastName:
+          type: string
+          example: Smith
+        phone:
+          type: string
+          example: '555-555-5555'
+```
+
+This snippet shows how to use domain inside the existing yaml files
+
+``` yaml
+paths:
+  /order:
+    post:
+     security: 
+       - password: [write]
+     requestBody:
+       content:
+         application/json:
+           schema:
+             # this shows how to use domain
+             $ref: 'https://api.swaggerhub.com/domains/hplussport1/hplus/2.0.0#/components/schemas/Order'
+     responses:
+       200:
+         description: This is a successful response
+         content:
+           application/json:
+             schema:
+               # this shows how to use domain
+               $ref: 'https://api.swaggerhub.com/domains/hplussport1/hplus/2.0.0#/components/schemas/Order'
+```
 
 
 
