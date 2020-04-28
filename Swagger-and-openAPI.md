@@ -916,7 +916,22 @@ Now, we will use this integration component to the imported API
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw19.jpg)
 
 
+Publishing public APIs
+https://www.linkedin.com/learning/building-apis-with-swagger-and-the-openapi-specification/publishing-public-apis?u=2169170
 
+After hosting our application on the real server, we will publish our APIs externally by clicking "publish" and "Share & Collaborate" button.
+
+(1) Hosting application (See the Microservice and Kubernetes Guide)
+
+(2) Add the hosting domain address to the server part in the API yaml file
+
+(3) Click "Publish" Button
+
+(4) Select "public" and "PUBLISH VERSION" on the window 
+
+(5) Click "Share & Collaborate" button
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw20.jpg)
 
 
 
