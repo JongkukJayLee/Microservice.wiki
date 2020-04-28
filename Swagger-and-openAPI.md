@@ -879,9 +879,20 @@ In normal case for mock APIs,
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw17.jpg)
 
+However, in the imported APIs cases, it doesn't provide the mock APIs features. So, for this case, we need to do with different way:
 
+(1) Click on the API name on Swagger Hub
 
+(2) Click the name inside on the left side of the page
 
+(3) Click on "Integrations" tab button
+
+(4) Click on "Add New Integration" button
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw18.jpg)
+ 
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw19.jpg)
 
 
 
