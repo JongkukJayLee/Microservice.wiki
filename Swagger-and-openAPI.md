@@ -859,6 +859,34 @@ Swagger provides a way to adopt the best practices for an organization's API def
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw16.jpg)
 
+Auto Mocking APIs
+
+https://www.linkedin.com/learning/building-apis-with-swagger-and-the-openapi-specification/auto-mocking-apis?u=2169170
+
+Swagger supports the ability to mock APIs, which imitates a real APIs by providing realistic responses to requests.
+
+In normal case for mock APIs,
+
+(1) Click API name on Swagger Hub
+
+(2) Click "view" icon
+
+(3) Click "Try it out" 
+
+(4) Click "Execute"
+
+(5) See the result
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw17.jpg)
+
+
+
+
+
+
+
+
+
 
 
 
