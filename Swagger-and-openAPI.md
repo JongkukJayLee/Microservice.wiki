@@ -923,12 +923,3 @@ Now, we will use this integration component to the imported API
 
 
 
-![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw19.jpg)
-
-
-
-
-
-
-
-
