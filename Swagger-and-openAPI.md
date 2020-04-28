@@ -889,8 +889,39 @@ However, in the imported APIs cases, it doesn't provide the mock APIs features. 
 
 (4) Click on "Add New Integration" button
 
+(5) Put the integration name
+
+(5) Click "Create" button and "Done" button
+
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw18.jpg)
  
+Now, we will use this integration component to the imported API
+
+(6) Click the "Gear" icon on the left side of the page
+
+(7) Copy the url
+
+(8) Open the imported API yaml
+
+(9) Write the server part
+
+(10) Replace the "/<owner>/<api>/<version>" in the url to the real information, which is in the URL on the browser
+
+(11) Click "Save" button
+
+(12) Click "view" icon
+
+(13) See the "Try it out" button on the simulation page
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw19.jpg)
+
+
+
+
+
+
+
+
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw19.jpg)
 
