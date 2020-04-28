@@ -916,7 +916,11 @@ Now, we will use this integration component to the imported API
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw19.jpg)
 
 
-Publishing public APIs
+**Hosting APIs in Azure <-- **
+**API server setup <-- IBM Cloud and Kubernetes**
+
+**Publishing public APIs**
+
 https://www.linkedin.com/learning/building-apis-with-swagger-and-the-openapi-specification/publishing-public-apis?u=2169170
 
 After hosting our application on the real server, we will publish our APIs externally by clicking "publish" and "Share & Collaborate" button.
@@ -933,6 +937,14 @@ After hosting our application on the real server, we will publish our APIs exter
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw20.jpg)
 
+**API management with Apigee**
+
+It shows google API-Gateway, apigee.
+
+https://www.linkedin.com/learning/building-apis-with-swagger-and-the-openapi-specification/api-management-with-apigee?u=2169170
+
+Monitoring API usage
+https://www.linkedin.com/learning/building-apis-with-swagger-and-the-openapi-specification/monitoring-api-usage?u=2169170
 
 
 
