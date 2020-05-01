@@ -1,3 +1,12 @@
+Reference:
+
+GitHub Flavored Markdown Spec
+
+https://github.github.com/gfm/#example-155
+
+
+
+
 
 `What is Markdown`
 
@@ -65,10 +74,19 @@ link
 [link test](www.google.ca)
 
 
+[foo]: /url "title"
+
+[foo]
 
 
+| abc | def |
+| --- | --- |
+| bar |
+| bar | baz | boo |
+| bar | baz | boo |
 
-
-
-
+| f\|oo  |
+| ------ |
+| b `\|` az |
+| b **\|** im |
 
