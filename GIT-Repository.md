@@ -13,8 +13,9 @@ Syntax guidance for basic Markdown usage
 
 https://docs.microsoft.com/en-us/azure/devops/project/wiki/markdown-guidance?view=azure-devops
 
+Tables Generator
 
-
+https://www.tablesgenerator.com/markdown_tables
 
 `What is Markdown`
 
@@ -97,4 +98,28 @@ link
 | ------ |
 | b `\|` az |
 | b **\|** im |
+
+table alignment
+
+| abc | def |
+| --- | :---: |
+| bar | baz |
+
+| abc | def |
+| --- | :--- |
+| bar | baz |
+
+| abc | def |
+|---------|---------:|
+| bar | baz |
+
+
+Strikethrough
+
+~~Strikethrough~~
+
+
+
+
+
 
