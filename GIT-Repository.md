@@ -4,6 +4,14 @@ GitHub Flavored Markdown Spec
 
 https://github.github.com/gfm/#example-155
 
+Collaborate documentation
+
+https://docs.microsoft.com/en-us/azure/devops/project/?view=azure-devops
+
+
+Syntax guidance for basic Markdown usage
+
+https://docs.microsoft.com/en-us/azure/devops/project/wiki/markdown-guidance?view=azure-devops
 
 
 
