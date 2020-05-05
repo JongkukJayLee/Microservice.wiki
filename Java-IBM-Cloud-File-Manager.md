@@ -21,7 +21,6 @@ Rest repositories to expose Spring Data repositories over REST
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/m1.jpg)
 
-
 (3) Click "Generate" Button 
 
 (4) Get "GS1CloudFileManager.zip" file
