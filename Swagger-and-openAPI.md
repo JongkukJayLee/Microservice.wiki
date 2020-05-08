@@ -976,6 +976,8 @@ Now you can see the frontend page, which is created with angular framework.
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw24.jpg)
 
+**Client SDK internals**
+
 When we look at source code structure inside the angular app, we can see the "product.service.ts", which inlcudes API pointing to server side application.
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw25.jpg)
