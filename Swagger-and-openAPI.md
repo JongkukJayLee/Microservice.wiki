@@ -921,12 +921,16 @@ Now, we will use this integration component to the imported API
 
 **Project architecture**
 
-We'll use the API definition file to generate several components in the system. We'll build out a virtual server that can mock API calls in Swagger Hub, and an angular client SDK for calling that API.
-In the end, we will replace Swagger Hub to API Gateway such as Apigee for production operation.
+https://www.linkedin.com/learning/building-apis-with-swagger-and-the-openapi-specification/project-architecture?u=2169170
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw21.jpg)
 
-Building an API client
+**Generating server stubs and client SDKs**
+
+https://www.linkedin.com/learning/building-apis-with-swagger-and-the-openapi-specification/building-an-api-client?u=2169170
+
+We'll use the API definition file to generate several components in the system. We'll build out a virtual server that can mock API calls in Swagger Hub, and an angular client SDK for calling that API.
+In the end, we will replace Swagger Hub to API Gateway such as Apigee for production operation.
 
 With this Swagger API, we can generate the API design to source codes for diverse programming languages of frentend and backend.
 
@@ -964,6 +968,10 @@ So, now we can obtain both server-side and client-side source codes.
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw23.jpg)
 
+**Building an API client**
+
+https://www.linkedin.com/learning/building-apis-with-swagger-and-the-openapi-specification/building-an-api-client?u=2169170
+
 The next step is that we need to copy all generated client source code to the angluar app named "hsports-client-app"
 
 And, open the visualstudiocode and when you open the hsports-client-app, you can find  inside the source code 
@@ -978,9 +986,15 @@ Now you can see the frontend page, which is created with angular framework.
 
 **Client SDK internals**
 
+https://www.linkedin.com/learning/building-apis-with-swagger-and-the-openapi-specification/client-sdk-internals?u=2169170
+
 When we look at source code structure inside the angular app, we can see the "product.service.ts", which inlcudes API pointing to server side application.
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw25.jpg)
+
+
+
+
 
 
 **Hosting APIs in Azure <-- **
