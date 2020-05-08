@@ -932,8 +932,13 @@ We can generate the API design to source codes for diverse programming languages
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw22.jpg)
 
+**Building APIs with Swagger and the OpenAPI Specification**
 
 
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw23.jpg)
+
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw24.jpg)
 
 **Hosting APIs in Azure <-- **
 **API server setup <-- IBM Cloud and Kubernetes**
