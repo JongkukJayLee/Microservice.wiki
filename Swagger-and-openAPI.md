@@ -926,13 +926,13 @@ In the end, we will replace Swagger Hub to API Gateway such as Apigee for produc
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw21.jpg)
 
-**Project architecture**
+**Building APIs with Swagger and the OpenAPI Specification**
 
 We can generate the API design to source codes for diverse programming languages. 
 
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw22.jpg)
 
 
-**Building APIs with Swagger and the OpenAPI Specification**
 
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw23.jpg)
