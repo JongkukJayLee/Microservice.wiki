@@ -919,6 +919,15 @@ Now, we will use this integration component to the imported API
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw19.jpg)
 
+**Project architecture**
+
+We'll use the API definition file to generate several components in the system. We'll build out a virtual server that can mock API calls in Swagger Hub, and an angular client SDK for calling that API.
+In the end, we will replace Swagger Hub to API Gateway such as Apigee for production operation.
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw21.jpg)
+
+
+
 
 **Hosting APIs in Azure <-- **
 **API server setup <-- IBM Cloud and Kubernetes**
