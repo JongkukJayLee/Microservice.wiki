@@ -926,19 +926,57 @@ In the end, we will replace Swagger Hub to API Gateway such as Apigee for produc
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw21.jpg)
 
-**Building APIs with Swagger and the OpenAPI Specification**
+Building an API client
 
-We can generate the API design to source codes for diverse programming languages. 
+With this Swagger API, we can generate the API design to source codes for diverse programming languages of frentend and backend.
+
+First, this picture shows how the swagger API can be generated to backend source code.
+
+(1) Click to the "Export" button
+
+(2) Click "Server Stub"
+
+(3) Click "Spring" 
+
+(4) Input project name, in this time, we input hsports-catalog-server
+
+(5) Click "Save" button
+
+When you go to the inside the project directory, we can see Spring Java source code. 
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw22.jpg)
 
+Also, we can generate client side source code, which is a API cunsumer.
 
+As you can see the below picture,
 
+(1) Click to the "Export" button
+
+(2) Click "Client SDK"
+
+(3) Click "typescript-angular"
+
+(4) Input project name, int this time, we will input "hsports-catalog-client"
+
+(5) Click "Save" button
+
+So, now we can obtain both server-side and client-side source codes.
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw23.jpg)
 
+The next step is that we need to copy all generated client source code to the angluar app named "hsports-client-app"
+
+And, open the visualstudiocode and when you open the hsports-client-app, you can find  inside the source code 
+
+Install angular using "npm install" command in visualstudiocode cli.
+
+Run angluar app using "ng serve" command.
+
+Now you can see the frontend page, which is created with angular framework.
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw24.jpg)
+
+When we look at source code structure inside the angular app, we can see the "product.service.ts", which inlcudes API pointing to server side application.
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw25.jpg)
 
