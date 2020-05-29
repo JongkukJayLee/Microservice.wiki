@@ -992,6 +992,55 @@ When we look at source code structure inside the angular app, we can see the "pr
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw25.jpg)
 
+**API implementation**
+
+https://www.linkedin.com/learning/building-apis-with-swagger-and-the-openapi-specification/api-implementation?u=2169170
+
+We already generated server side Java source code from Swagger hub. In this session, we will see how to utilize the source code in the real world project.
+
+The steps for this are:
+
+(1) "Import source codes generated in Swagger into Eclipse".
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw26.jpg)
+
+(2) Prepare the data service Spring java file
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw27.jpg)
+
+(3) Import Product date service in Controller and get all product data / each product information
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw28.jpg)
+
+(4) Run Spring boot application
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw29.jpg)
+
+(5) Get all product data from Application
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw30.jpg)
+
+(6) Get product data from Application
+
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw31.jpg)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
