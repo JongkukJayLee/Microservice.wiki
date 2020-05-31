@@ -1024,14 +1024,15 @@ The steps for this are:
 
 ![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw31.jpg)
 
+**Packaging the API implementation**
 
+To create java Spring packaging, we can use maven. Set "clean package" in the goals field.
 
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw32.jpg)
 
+Then, we can see the packaging jar file in workspace project target directory.
 
-
-
-
-
+![ms1](https://github.com/JongkukJayLee/Microservice/blob/master/images/sw33.jpg)
 
 
 
